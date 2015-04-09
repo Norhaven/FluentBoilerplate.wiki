@@ -20,4 +20,4 @@ I'm interested in hearing about any bugs you find! Create a new issue and tag it
 * Expected Behavior
 * Actual Behavior
 
-### Have another way you'd like to help? Contact me and I'll see what I can do.
+### Have another way you'd like to help? Contact me!
