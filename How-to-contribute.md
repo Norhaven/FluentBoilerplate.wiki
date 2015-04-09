@@ -16,8 +16,8 @@ Feel free to create a new issue and tag it with the "suggestion" label. I will r
 
 I'm interested in hearing about any bugs you find! Create a new issue and tag it with the "bug report" label. I will review it and possibly get more information from you. Please use the following format for bug reports.
 
-Summary
-Expected Behavior
-Actual Behavior
+* Summary of problem
+* Expected Behavior
+* Actual Behavior
 
 ### Have another way you'd like to help? Contact me and I'll see what I can do.
