@@ -19,5 +19,7 @@ I'm interested in hearing about any bugs you find! Create a new issue and tag it
 * Summary of problem
 * Expected Behavior
 * Actual Behavior
+* Steps To Reproduce
+* (Ideally) A small, self-contained, working snippet of code that reproduces the issue.
 
 ### Have another way you'd like to help? Contact me!
