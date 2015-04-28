@@ -8,11 +8,11 @@ Beyond the issues that are up for grabs, **please do not just work on something 
 
 ## Leave a suggestion
 
-Feel free to create a new issue and tag it with the **"suggestion"** label. I will review it and probably talk through the idea with you. If it's something that we do want to do, it will be transitioned into the queue with the appropriate labels.
+Feel free to create a new issue and tag it with the ["suggestion"](https://github.com/Norhaven/FluentBoilerplate/labels/suggestion) label. I will review it and probably talk through the idea with you. If it's something that we do want to do, it will be transitioned into the queue with the appropriate labels.
 
 ## Report a bug
 
-I'm interested in hearing about any bugs you find! Create a new issue and tag it with the **"bug report"** label. I will review it and possibly get more information from you. Please use the following format for bug reports.
+I'm interested in hearing about any bugs you find! Create a new issue and tag it with the ["bug report"](https://github.com/Norhaven/FluentBoilerplate/labels/bug%20report) label. I will review it and possibly get more information from you. Please use the following format for bug reports.
 
 * Summary of problem
 * Expected Behavior
