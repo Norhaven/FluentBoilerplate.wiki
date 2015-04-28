@@ -22,6 +22,7 @@ These should be talked through with the owner but are more likely to be okay.
 Changes in this category are things like:
 * Changing log output or logging additional information
 * Changing timing of operations
+* Changing error message text
 
 These are changes that, although public, are unlikely to be depended upon or have no inherent guarantee of stability.
 
