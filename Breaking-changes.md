@@ -21,7 +21,7 @@ Changes in this category are things like:
 * Changing timing of operations
 These are changes that, although public, are unlikely to be depended upon or have no inherent guarantee of stability.
 
-### Changes that are not public and do not fall into the categories above are fine to make at will.
-### We do not offer any guarantees of stability of these things. Breaking private reflection is completely acceptable.
+**Changes that are not public and do not fall into the categories above are fine to make at will.
+We do not offer any guarantees of stability of these things. Breaking private reflection is completely acceptable.**
 
 
