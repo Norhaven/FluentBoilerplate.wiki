@@ -7,6 +7,7 @@ Public contract changes that fall into this category are things like:
 * Throwing a new exception in an existing scenario
 * Changing the value of a constant or enum
 These should never happen without an extremely good reason and talking it through with the owner.
+
 ## Subtle 
 
 Changes in this category are things like:
