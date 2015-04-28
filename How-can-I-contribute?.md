@@ -1,5 +1,3 @@
-# How can I help out?
-
 I'm glad you asked! First, make sure you understand our policy on [breaking changes.](https://github.com/Norhaven/FluentBoilerplate/wiki/Breaking-changes) Once you've done that, take a look below and see which of these ways to contribute match your interest.
 
 ## Grab something
